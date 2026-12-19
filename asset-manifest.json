@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/karmin-portfolio/static/css/main.b7569771.css",
+    "main.js": "/karmin-portfolio/static/js/main.64092d12.js",
+    "static/js/453.cc652da9.chunk.js": "/karmin-portfolio/static/js/453.cc652da9.chunk.js",
+    "static/media/avatar.jpg": "/karmin-portfolio/static/media/avatar.eb59c6134d32a53db71c.jpg",
+    "static/media/bg-light.png": "/karmin-portfolio/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/bg-dark.png": "/karmin-portfolio/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/p6.png": "/karmin-portfolio/static/media/p6.03ebaa71d5787e0e5c70.png",
+    "static/media/p4.png": "/karmin-portfolio/static/media/p4.95dd0d3b6f22e555904a.png",
+    "static/media/p3.png": "/karmin-portfolio/static/media/p3.578a040f05081383380d.png",
+    "static/media/p5.png": "/karmin-portfolio/static/media/p5.aeb424bcc24f061fdecb.png",
+    "static/media/p2.png": "/karmin-portfolio/static/media/p2.40c25d1d87bf51ea5dec.png",
+    "static/media/p1.png": "/karmin-portfolio/static/media/p1.e3024c5c2e785c9b5675.png",
+    "index.html": "/karmin-portfolio/index.html",
+    "main.b7569771.css.map": "/karmin-portfolio/static/css/main.b7569771.css.map",
+    "main.64092d12.js.map": "/karmin-portfolio/static/js/main.64092d12.js.map",
+    "453.cc652da9.chunk.js.map": "/karmin-portfolio/static/js/453.cc652da9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b7569771.css",
+    "static/js/main.64092d12.js"
+  ]
+}
